@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/styles.css" />
@@ -20,33 +20,48 @@
       <nav aria-label="Primary navigation">
         <div class="container">
           <div class="nav-content">
-            <a href="index.html" class="logo">
-              <img src="images/logo.png" alt="Origin Digital" />
-            </a>
+            <div class="nav-top">
+              <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Origin Digital" />
+              </a>
 
-            <ul class="nav-links">
-              <li><a href="index.html">Home</a></li>
-              <li><a href="about.html">About</a></li>
-              <li><a href="services.html">Services</a></li>
-              <li><a href="portfolio.html">Portfolio</a></li>
-              <li><a href="faq.html">FAQ</a></li>
-              <li><a href="contact.html" aria-current="page">Contact</a></li>
-            </ul>
+              <button
+                class="nav-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="primary-menu"
+                aria-label="Open navigation menu"
+              >
+                <span class="nav-toggle-open" aria-hidden="true">☰</span>
+                <span class="nav-toggle-close" aria-hidden="true">×</span>
+              </button>
+            </div>
+
+            <div class="nav-menu" id="primary-menu">
+              <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+              </ul>
+
+              <a
+                class="btn btn--secondary btn--small btn--alternate"
+                href="#contact-form"
+              >
+                Start a Project
+              </a>
+            </div>
           </div>
-
-          <a
-            class="btn btn--secondary btn--small btn--alternate"
-            href="#contact-form"
-          >
-            Start a Project
-          </a>
         </div>
       </nav>
     </header>
 
     <main>
       <!-- ! HERO -->
-      <section class="hero">
+      <section class="hero hero--contact">
         <div class="container">
           <div class="hero-text">
             <h1 class="hero-title">Let's talk</h1>
@@ -72,46 +87,54 @@
           </div>
 
           <form>
-            <label for="name">Name</label>
-            <input
-              type="text"
-              name="name"
-              id="name"
-              placeholder="Your name"
-              required
-            />
+            <div class="form-container">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                name="name"
+                id="name"
+                placeholder="Your name"
+                required
+              />
+            </div>
 
-            <label for="email">Email</label>
-            <input
-              type="email"
-              name="email"
-              id="email"
-              placeholder="Your email"
-              required
-            />
+            <div class="form-container">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="Your email"
+                required
+              />
+            </div>
 
-            <label for="subject">Subject</label>
-            <input
-              type="text"
-              name="subject"
-              id="subject"
-              placeholder="Your subject"
-              required
-            />
+            <div class="form-container">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                name="subject"
+                id="subject"
+                placeholder="Your subject"
+                required
+              />
+            </div>
 
-            <label for="message">Message</label>
-            <textarea
-              name="message"
-              id="message"
-              placeholder="Tell us about your project..."
-              required
-            ></textarea>
+            <div class="form-container">
+              <label for="message">Message</label>
+              <textarea
+                name="message"
+                id="message"
+                placeholder="Tell us about your project..."
+                required
+              ></textarea>
 
-            <input
-              type="submit"
-              value="Send Message"
-              class="btn btn--primary"
-            />
+              <input
+                type="submit"
+                value="Send Message"
+                class="btn btn--primary"
+              />
+            </div>
           </form>
         </div>
       </section>
@@ -178,4 +201,5 @@
       </div>
     </footer>
   </body>
+  <script src="js/script.js" defer></script>
 </html>

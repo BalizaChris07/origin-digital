@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/styles.css" />
@@ -20,28 +20,43 @@
       <nav aria-label="Primary navigation">
         <div class="container">
           <div class="nav-content">
-            <a href="index.html" class="logo">
-              <img src="images/logo.png" alt="Origin Digital" />
-            </a>
+            <div class="nav-top">
+              <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Origin Digital" />
+              </a>
 
-            <ul class="nav-links">
-              <li><a href="index.html">Home</a></li>
-              <li><a href="about.html">About</a></li>
-              <li><a href="services.html">Services</a></li>
-              <li>
-                <a href="portfolio.html" aria-current="page">Portfolio</a>
-              </li>
-              <li><a href="faq.html">FAQ</a></li>
-              <li><a href="contact.html">Contact</a></li>
-            </ul>
+              <button
+                class="nav-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="primary-menu"
+                aria-label="Open navigation menu"
+              >
+                <span class="nav-toggle-open" aria-hidden="true">☰</span>
+                <span class="nav-toggle-close" aria-hidden="true">×</span>
+              </button>
+            </div>
+
+            <div class="nav-menu" id="primary-menu">
+              <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li>
+                  <a href="portfolio.html" aria-current="page">Portfolio</a>
+                </li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+
+              <a
+                class="btn btn--secondary btn--small btn--alternate"
+                href="contact.html"
+              >
+                Start a Project
+              </a>
+            </div>
           </div>
-
-          <a
-            class="btn btn--secondary btn--small btn--alternate"
-            href="contact.html"
-          >
-            Start a Project
-          </a>
         </div>
       </nav>
     </header>
@@ -96,179 +111,185 @@
 
           <div class="concepts-content">
             <ul class="concepts-card-list">
-              <li>
-                <article class="concepts-card">
-                  <div class="concept-content">
-                    <div
-                      class="section-title section-title--left section-title--light section-title--small"
-                    >
-                      <p class="section-label">Hospitality</p>
+              <div class="first-row">
+                <li>
+                  <article class="concepts-card">
+                    <div class="concept-content">
+                      <div
+                        class="section-title section-title--left section-title--light section-title--small"
+                      >
+                        <p class="section-label">Hospitality</p>
 
-                      <div class="section-heading-content">
-                        <h3>A warm room on a cold screen</h3>
+                        <div class="section-heading-content">
+                          <h3>A warm room on a cold screen</h3>
 
-                        <p>
-                          A restaurant website concept focused on clear menus,
-                          responsive layout, and an inviting visual experience.
-                        </p>
+                          <p>
+                            A restaurant website concept focused on clear menus,
+                            responsive layout, and an inviting visual
+                            experience.
+                          </p>
+                        </div>
+                      </div>
+
+                      <div class="concept-action">
+                        <a
+                          href="portfolio.html"
+                          class="btn btn--link btn--alternate"
+                        >
+                          View Project
+                        </a>
                       </div>
                     </div>
 
-                    <div class="concept-action">
-                      <a
-                        href="portfolio.html"
-                        class="btn btn--link btn--alternate"
+                    <img
+                      src="images/showcase-concept-1.png"
+                      alt="Preview of The Warm Room restaurant website concept"
+                    />
+                  </article>
+                </li>
+
+                <li>
+                  <article class="concepts-card">
+                    <div class="concept-content">
+                      <div
+                        class="section-title section-title--left section-title--light section-title--small"
                       >
-                        View Project
-                      </a>
-                    </div>
-                  </div>
+                        <p class="section-label">Healthcare</p>
 
-                  <img
-                    src="images/showcase-concept-1.png"
-                    alt="Preview of The Warm Room restaurant website concept"
-                  />
-                </article>
-              </li>
+                        <div class="section-heading-content">
+                          <h3>Quiet and certain</h3>
 
-              <li>
-                <article class="concepts-card">
-                  <div class="concept-content">
-                    <div
-                      class="section-title section-title--left section-title--light section-title--small"
-                    >
-                      <p class="section-label">Healthcare</p>
+                          <p>
+                            A calm space where patients find answers before they
+                            ask.
+                          </p>
+                        </div>
+                      </div>
 
-                      <div class="section-heading-content">
-                        <h3>Quiet and certain</h3>
-
-                        <p>
-                          A calm space where patients find answers before they
-                          ask.
-                        </p>
+                      <div class="concept-action">
+                        <a
+                          href="portfolio.html"
+                          class="btn btn--link btn--alternate"
+                        >
+                          View Project
+                        </a>
                       </div>
                     </div>
 
-                    <div class="concept-action">
-                      <a
-                        href="portfolio.html"
-                        class="btn btn--link btn--alternate"
+                    <img
+                      src="images/showcase-concept-2.png"
+                      alt="Preview of Quiet Certainty clinic website concept"
+                    />
+                  </article>
+                </li>
+
+                <li>
+                  <article class="concepts-card">
+                    <div class="concept-content">
+                      <div
+                        class="section-title section-title--left section-title--light section-title--small"
                       >
-                        View Project
-                      </a>
-                    </div>
-                  </div>
+                        <p class="section-label">Fitness</p>
 
-                  <img
-                    src="images/showcase-concept-2.png"
-                    alt="Preview of Quiet Certainty clinic website concept"
-                  />
-                </article>
-              </li>
+                        <div class="section-heading-content">
+                          <h3>Sweat and steel</h3>
 
-              <li>
-                <article class="concepts-card">
-                  <div class="concept-content">
-                    <div
-                      class="section-title section-title--left section-title--light section-title--small"
-                    >
-                      <p class="section-label">Fitness</p>
+                          <p>
+                            A fitness website concept focused on strong visuals,
+                            mobile-first layout, and clear class information.
+                          </p>
+                        </div>
+                      </div>
 
-                      <div class="section-heading-content">
-                        <h3>Sweat and steel</h3>
-
-                        <p>
-                          A fitness website concept focused on strong visuals,
-                          mobile-first layout, and clear class information.
-                        </p>
+                      <div class="concept-action">
+                        <a
+                          href="portfolio.html"
+                          class="btn btn--link btn--alternate"
+                        >
+                          View Project
+                        </a>
                       </div>
                     </div>
 
-                    <div class="concept-action">
-                      <a
-                        href="portfolio.html"
-                        class="btn btn--link btn--alternate"
+                    <img
+                      src="images/showcase-concept-3.png"
+                      alt="Preview of Sweat and Steel fitness website concept"
+                    />
+                  </article>
+                </li>
+              </div>
+
+              <div class="second-row">
+                <li>
+                  <article class="concepts-card">
+                    <div class="concept-content">
+                      <div
+                        class="section-title section-title--left section-title--light section-title--small"
                       >
-                        View Project
-                      </a>
-                    </div>
-                  </div>
+                        <p class="section-label">Professional Services</p>
 
-                  <img
-                    src="images/showcase-concept-3.png"
-                    alt="Preview of Sweat and Steel fitness website concept"
-                  />
-                </article>
-              </li>
+                        <div class="section-heading-content">
+                          <h3>Weight and trust</h3>
 
-              <li>
-                <article class="concepts-card">
-                  <div class="concept-content">
-                    <div
-                      class="section-title section-title--left section-title--light section-title--small"
-                    >
-                      <p class="section-label">Professional Services</p>
+                          <p>
+                            Plain language and a firm handshake built with
+                            typography.
+                          </p>
+                        </div>
+                      </div>
 
-                      <div class="section-heading-content">
-                        <h3>Weight and trust</h3>
-
-                        <p>
-                          Plain language and a firm handshake built with
-                          typography.
-                        </p>
+                      <div class="concept-action">
+                        <a
+                          href="portfolio.html"
+                          class="btn btn--link btn--alternate"
+                        >
+                          View Project
+                        </a>
                       </div>
                     </div>
 
-                    <div class="concept-action">
-                      <a
-                        href="portfolio.html"
-                        class="btn btn--link btn--alternate"
+                    <img
+                      src="images/showcase-concept-4.png"
+                      alt="Preview of Weight and Trust professional services website concept"
+                    />
+                  </article>
+                </li>
+
+                <li>
+                  <article class="concepts-card">
+                    <div class="concept-content">
+                      <div
+                        class="section-title section-title--left section-title--light section-title--small"
                       >
-                        View Project
-                      </a>
-                    </div>
-                  </div>
+                        <p class="section-label">Retail</p>
 
-                  <img
-                    src="images/showcase-concept-4.png"
-                    alt="Preview of Weight and Trust professional services website concept"
-                  />
-                </article>
-              </li>
+                        <div class="section-heading-content">
+                          <h3>Objects with soul</h3>
 
-              <li>
-                <article class="concepts-card">
-                  <div class="concept-content">
-                    <div
-                      class="section-title section-title--left section-title--light section-title--small"
-                    >
-                      <p class="section-label">Retail</p>
+                          <p>
+                            A shop window that feels like the wood of the
+                            shelves.
+                          </p>
+                        </div>
+                      </div>
 
-                      <div class="section-heading-content">
-                        <h3>Objects with soul</h3>
-
-                        <p>
-                          A shop window that feels like the wood of the shelves.
-                        </p>
+                      <div class="concept-action">
+                        <a
+                          href="portfolio.html"
+                          class="btn btn--link btn--alternate"
+                        >
+                          View Project
+                        </a>
                       </div>
                     </div>
 
-                    <div class="concept-action">
-                      <a
-                        href="portfolio.html"
-                        class="btn btn--link btn--alternate"
-                      >
-                        View Project
-                      </a>
-                    </div>
-                  </div>
-
-                  <img
-                    src="images/showcase-concept-5.png"
-                    alt="Preview of Objects with Soul retail website concept"
-                  />
-                </article>
-              </li>
+                    <img
+                      src="images/showcase-concept-5.png"
+                      alt="Preview of Objects with Soul retail website concept"
+                    />
+                  </article>
+                </li>
+              </div>
             </ul>
           </div>
         </div>
@@ -391,7 +412,7 @@
       <!-- ! WHAT THIS WORK PROVES -->
       <section class="what-proves">
         <div class="container">
-          <h2>What this work proves</h2>
+          <h2>What this work <br />proves</h2>
 
           <ul class="what-proves-list">
             <li class="what-proves-card">
@@ -567,4 +588,5 @@
       </div>
     </footer>
   </body>
+  <script src="js/script.js" defer></script>
 </html>

@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/styles.css" />
@@ -19,33 +19,50 @@
       <nav aria-label="Primary navigation">
         <div class="container">
           <div class="nav-content">
-            <a href="index.html" class="logo">
-              <img src="images/logo.png" alt="Origin Digital" />
-            </a>
+            <div class="nav-top">
+              <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Origin Digital" />
+              </a>
 
-            <ul class="nav-links">
-              <li><a href="index.html">Home</a></li>
-              <li><a href="about.html">About</a></li>
-              <li><a href="services.html" aria-current="page">Services</a></li>
-              <li><a href="portfolio.html">Portfolio</a></li>
-              <li><a href="faq.html">FAQ</a></li>
-              <li><a href="contact.html">Contact</a></li>
-            </ul>
+              <button
+                class="nav-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="primary-menu"
+                aria-label="Open navigation menu"
+              >
+                <span class="nav-toggle-open" aria-hidden="true">☰</span>
+                <span class="nav-toggle-close" aria-hidden="true">×</span>
+              </button>
+            </div>
+
+            <div class="nav-menu" id="primary-menu">
+              <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li>
+                  <a href="services.html" aria-current="page">Services</a>
+                </li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+
+              <a
+                class="btn btn--secondary btn--small btn--alternate"
+                href="contact.html"
+              >
+                Start a Project
+              </a>
+            </div>
           </div>
-
-          <a
-            class="btn btn--secondary btn--small btn--alternate"
-            href="contact.html"
-          >
-            Start a Project
-          </a>
         </div>
       </nav>
     </header>
 
     <main>
       <!-- ! HERO -->
-      <section class="hero">
+      <section class="hero hero--services">
         <div class="container">
           <div class="hero-content">
             <p class="section-label">Services</p>
@@ -294,12 +311,11 @@
       <!-- ! WHY US -->
       <section class="why-us why-us--services">
         <ul class="why-us-list">
+          <div class="section-info">
+            <p>01</p>
+            <p>Professional quality</p>
+          </div>
           <li class="why-us-item">
-            <div class="section-info">
-              <p>01</p>
-              <p>Professional quality</p>
-            </div>
-
             <div class="why-us-item-content">
               <div
                 class="section-title section-title--left section-title--light"
@@ -320,12 +336,11 @@
             <img src="images/why-us-services-icon-1.png" alt="" />
           </li>
 
+          <div class="section-info">
+            <p>02</p>
+            <p>Efficient process</p>
+          </div>
           <li class="why-us-item">
-            <div class="section-info">
-              <p>02</p>
-              <p>Efficient process</p>
-            </div>
-
             <div class="why-us-item-content">
               <div
                 class="section-title section-title--left section-title--light"
@@ -346,12 +361,11 @@
             <img src="images/why-us-services-icon-2.png" alt="" />
           </li>
 
+          <div class="section-info">
+            <p>03</p>
+            <p>Fair pricing</p>
+          </div>
           <li class="why-us-item">
-            <div class="section-info">
-              <p>03</p>
-              <p>Fair pricing</p>
-            </div>
-
             <div class="why-us-item-content">
               <div
                 class="section-title section-title--left section-title--light"
@@ -372,12 +386,11 @@
             <img src="images/why-us-services-icon-3.png" alt="" />
           </li>
 
+          <div class="section-info">
+            <p>04</p>
+            <p>Clear communication</p>
+          </div>
           <li class="why-us-item">
-            <div class="section-info">
-              <p>04</p>
-              <p>Clear communication</p>
-            </div>
-
             <div class="why-us-item-content">
               <div
                 class="section-title section-title--left section-title--light"
@@ -486,4 +499,5 @@
       </div>
     </footer>
   </body>
+  <script src="js/script.js" defer></script>
 </html>

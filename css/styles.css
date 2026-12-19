@@ -1769,6 +1769,14 @@ footer > .container {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--space-4);
+
+    .value-card-content h3 {
+      font-size: clamp(1.5rem, calc(0.36125rem + 3.704vw), 1.75rem);
+
+      @media (width < 1024px) {
+        overflow-wrap: anywhere;
+      }
+    }
   }
 
   .people .container .people-card-list {
@@ -1792,7 +1800,12 @@ footer > .container {
   .why-us--home .why-us-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
     gap: var(--space-4);
+
+    .why-us-card {
+      max-width: none;
+    }
   }
 
   .services--home .service-list {
@@ -1802,13 +1815,26 @@ footer > .container {
 
     .service-card {
       height: 100%;
+
+      h3 {
+        font-size: clamp(1.5rem, calc(0.160625rem + 3.572vw), 1.875rem);
+
+        @media (width < 1024px) {
+          overflow-wrap: anywhere;
+        }
+      }
     }
   }
 
   .process--home .process-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
     gap: var(--space-4);
+
+    .process-card {
+      max-width: none;
+    }
   }
 
   .portfolio .portfolio-list {
@@ -2143,11 +2169,13 @@ footer > .container {
     .why-us-list {
       display: flex;
       flex-direction: row;
+      align-items: center;
       gap: var(--space-4);
 
       .why-us-card {
         display: flex;
         flex-direction: column;
+        max-width: 428px;
         gap: var(--space-3);
 
         .why-us-card-content {
@@ -2236,9 +2264,11 @@ footer > .container {
   .process--home > .container > .process-list {
     display: flex;
     flex-direction: row;
+    align-items: center;
     gap: var(--space-4);
 
     .process-card {
+      max-width: 428px;
       gap: var(--space-3);
     }
 

@@ -15,6 +15,7 @@
   </head>
 
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
       <!-- ! NAVIGATION -->
       <nav aria-label="Primary navigation">
@@ -59,7 +60,7 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <!-- ! HERO -->
       <section class="hero hero--contact">
         <div class="container">
@@ -86,12 +87,15 @@
             </div>
           </div>
 
-          <form>
+          <p id="contact-demo-notice" role="status">
+            Portfolio demo. All fields are required. Messages are not sent.
+          </p>
+
+          <form id="contact-demo-form">
             <div class="form-container">
               <label for="name">Name</label>
               <input
                 type="text"
-                name="name"
                 id="name"
                 placeholder="Your name"
                 required
@@ -102,7 +106,6 @@
               <label for="email">Email</label>
               <input
                 type="email"
-                name="email"
                 id="email"
                 placeholder="Your email"
                 required
@@ -113,7 +116,6 @@
               <label for="subject">Subject</label>
               <input
                 type="text"
-                name="subject"
                 id="subject"
                 placeholder="Your subject"
                 required
@@ -123,7 +125,6 @@
             <div class="form-container">
               <label for="message">Message</label>
               <textarea
-                name="message"
                 id="message"
                 placeholder="Tell us about your project..."
                 required
@@ -131,8 +132,9 @@
 
               <input
                 type="submit"
-                value="Send Message"
+                value="Check message"
                 class="btn btn--primary"
+                disabled
               />
             </div>
           </form>
@@ -159,36 +161,21 @@
             </ul>
           </nav>
 
-          <ul class="footer-social-links">
+          <ul class="footer-social-links" aria-hidden="true">
             <li>
-              <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-              >
+              <a>
                 <img src="images/social-icon-linkedin.png" alt="" />
               </a>
             </li>
 
             <li>
-              <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Instagram"
-              >
+              <a>
                 <img src="images/social-icon-instagram.png" alt="" />
               </a>
             </li>
 
             <li>
-              <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-              >
+              <a>
                 <img src="images/social-icon-github.png" alt="" />
               </a>
             </li>

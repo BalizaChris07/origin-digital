@@ -15,6 +15,7 @@
   </head>
 
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
       <!-- ! NAVIGATION -->
       <nav aria-label="Primary navigation">
@@ -61,7 +62,7 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <!-- ! HERO -->
       <section class="hero hero--split">
         <div class="container">
@@ -110,8 +111,8 @@
           </div>
 
           <div class="concepts-content">
-            <ul class="concepts-card-list">
-              <div class="first-row">
+            <div class="concepts-card-list">
+              <ul class="first-row">
                 <li>
                   <article class="concepts-card">
                     <div class="concept-content">
@@ -133,10 +134,10 @@
 
                       <div class="concept-action">
                         <a
-                          href="portfolio.html"
+                          href="#the-warm-room"
                           class="btn btn--link btn--alternate"
                         >
-                          View Project
+                          The Warm Room brief
                         </a>
                       </div>
                     </div>
@@ -168,10 +169,10 @@
 
                       <div class="concept-action">
                         <a
-                          href="portfolio.html"
+                          href="#quiet-certainty"
                           class="btn btn--link btn--alternate"
                         >
-                          View Project
+                          Quiet Certainty brief
                         </a>
                       </div>
                     </div>
@@ -203,10 +204,10 @@
 
                       <div class="concept-action">
                         <a
-                          href="portfolio.html"
+                          href="#sweat-and-steel"
                           class="btn btn--link btn--alternate"
                         >
-                          View Project
+                          Sweat and Steel brief
                         </a>
                       </div>
                     </div>
@@ -217,9 +218,9 @@
                     />
                   </article>
                 </li>
-              </div>
+              </ul>
 
-              <div class="second-row">
+              <ul class="second-row">
                 <li>
                   <article class="concepts-card">
                     <div class="concept-content">
@@ -238,14 +239,6 @@
                         </div>
                       </div>
 
-                      <div class="concept-action">
-                        <a
-                          href="portfolio.html"
-                          class="btn btn--link btn--alternate"
-                        >
-                          View Project
-                        </a>
-                      </div>
                     </div>
 
                     <img
@@ -273,14 +266,6 @@
                         </div>
                       </div>
 
-                      <div class="concept-action">
-                        <a
-                          href="portfolio.html"
-                          class="btn btn--link btn--alternate"
-                        >
-                          View Project
-                        </a>
-                      </div>
                     </div>
 
                     <img
@@ -289,8 +274,8 @@
                     />
                   </article>
                 </li>
-              </div>
-            </ul>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
@@ -312,7 +297,7 @@
               <article class="concepts-featured-card">
                 <div class="concepts-left-content">
                   <div class="concepts-content-top">
-                    <h3>The Warm Room</h3>
+                    <h3 id="the-warm-room" tabindex="-1">The Warm Room</h3>
 
                     <p>
                       A farm-to-table restaurant concept designed around
@@ -327,11 +312,6 @@
                     <li class="tag">Semantic HTML</li>
                   </ul>
 
-                  <div class="portfolio-card-actions">
-                    <a href="portfolio.html" class="btn btn--link">
-                      View Project
-                    </a>
-                  </div>
                 </div>
 
                 <img
@@ -345,7 +325,7 @@
               <article class="concepts-featured-card">
                 <div class="concepts-left-content">
                   <div class="concepts-content-top">
-                    <h3>Quiet Certainty</h3>
+                    <h3 id="quiet-certainty" tabindex="-1">Quiet Certainty</h3>
 
                     <p>
                       A medical clinic needed a calm space where patients could
@@ -359,11 +339,6 @@
                     <li class="tag">Responsive Layout</li>
                   </ul>
 
-                  <div class="portfolio-card-actions">
-                    <a href="portfolio.html" class="btn btn--link">
-                      View Project
-                    </a>
-                  </div>
                 </div>
 
                 <img
@@ -377,7 +352,7 @@
               <article class="concepts-featured-card">
                 <div class="concepts-left-content">
                   <div class="concepts-content-top">
-                    <h3>Sweat and Steel</h3>
+                    <h3 id="sweat-and-steel" tabindex="-1">Sweat and Steel</h3>
 
                     <p>
                       An independent gym concept using bold imagery, a
@@ -392,11 +367,6 @@
                     <li class="tag">CSS Grid</li>
                   </ul>
 
-                  <div class="portfolio-card-actions">
-                    <a href="portfolio.html" class="btn btn--link">
-                      View Project
-                    </a>
-                  </div>
                 </div>
 
                 <img
@@ -430,7 +400,7 @@
 
               <div class="what-proves-card-actions">
                 <a href="faq.html" class="btn btn--link">
-                  View design details
+                  Read the FAQs
                 </a>
               </div>
             </li>
@@ -450,7 +420,7 @@
 
               <div class="what-proves-card-actions">
                 <a href="faq.html" class="btn btn--link">
-                  View responsive layout
+                  Read the FAQs
                 </a>
               </div>
             </li>
@@ -471,7 +441,7 @@
 
               <div class="what-proves-card-actions">
                 <a href="faq.html" class="btn btn--link">
-                  View accessibility details
+                  Read the FAQs
                 </a>
               </div>
             </li>
@@ -492,7 +462,7 @@
 
               <div class="what-proves-card-actions">
                 <a href="faq.html" class="btn btn--link">
-                  View solution approach
+                  Read the FAQs
                 </a>
               </div>
             </li>
@@ -546,36 +516,21 @@
             </ul>
           </nav>
 
-          <ul class="footer-social-links">
+          <ul class="footer-social-links" aria-hidden="true">
             <li>
-              <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-              >
+              <a>
                 <img src="images/social-icon-linkedin.png" alt="" />
               </a>
             </li>
 
             <li>
-              <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Instagram"
-              >
+              <a>
                 <img src="images/social-icon-instagram.png" alt="" />
               </a>
             </li>
 
             <li>
-              <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-              >
+              <a>
                 <img src="images/social-icon-github.png" alt="" />
               </a>
             </li>

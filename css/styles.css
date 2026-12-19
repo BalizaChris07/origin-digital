@@ -421,14 +421,6 @@ footer > .container {
   color: var(--color-bg-page);
 }
 
-.footer-social-links {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  list-style: none;
-}
-
 .footer-credits {
   padding-top: var(--space-2);
   text-align: center;
@@ -1026,17 +1018,6 @@ footer > .container {
           flex-direction: column;
           gap: var(--space-12);
           text-align: center;
-        }
-
-        .people-social-links {
-          display: flex;
-          justify-content: center;
-          gap: var(--space-14);
-          list-style: none;
-        }
-        li > a > img {
-          width: 1.5rem;
-          height: 1.5rem;
         }
       }
 
@@ -2117,6 +2098,10 @@ footer > .container {
     text-align: left;
   }
 
+  .footer-contents > nav {
+    margin-inline: auto;
+  }
+
   .footer-links {
     flex-direction: row;
     gap: var(--space-4);
@@ -2124,10 +2109,6 @@ footer > .container {
 
   .footer-links a {
     font-size: 16px;
-  }
-
-  .footer-social-links {
-    gap: 12px;
   }
 
   .footer-credits {

@@ -1285,6 +1285,10 @@ footer > .container {
       gap: var(--space-40);
       padding-top: var(--space-40);
 
+      .included-item-marker {
+        flex-shrink: 0;
+      }
+
       img {
         width: 3rem;
         height: 3rem;
@@ -1603,6 +1607,10 @@ footer > .container {
       .faq-accordion {
         background-color: var(--color-text-muted);
         border-radius: var(--radius-md);
+
+        &:not([open]) summary img {
+          transform: rotate(45deg);
+        }
 
         summary {
           display: flex;

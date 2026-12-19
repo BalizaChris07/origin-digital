@@ -2666,8 +2666,8 @@ footer > .container {
 
   .snapshot {
     .container {
-      display: flex;
-      flex-direction: row;
+      display: grid;
+      grid-template-columns: minmax(0, 77fr) minmax(0, 75fr);
       gap: var(--space-7);
 
       .snapshot-content {
@@ -2707,14 +2707,17 @@ footer > .container {
           display: flex;
           flex-direction: column;
           gap: var(--space-1);
+          padding-left: min(2rem, var(--space-5));
 
           .snapshot-stat-value {
-            font-size: 80px;
+            font-size: calc(1.5rem + clamp(24px, calc(24px + (100vw - 1024px) / 13), 56px));
+            overflow-wrap: anywhere;
           }
 
           p {
-            font-size: 26px;
+            font-size: clamp(1.125rem, calc(1.125rem + (100vw - 1024px) / 52), 1.625rem);
             line-height: var(--line-height-card-title-small);
+            overflow-wrap: anywhere;
           }
         }
       }

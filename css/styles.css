@@ -3032,35 +3032,45 @@ footer > .container {
         flex-direction: column;
         gap: var(--space-4);
 
-        .first-row {
-          display: flex;
-          flex-direction: row;
-          justify-content: center;
+        .first-row,
+        .second-row {
+          display: grid;
+          align-items: stretch;
           margin-inline: auto;
           gap: var(--space-4);
 
+          > li {
+            display: grid;
+          }
+        }
+
+        .first-row {
+          width: min(100%, calc(3 * 304px + 2 * var(--space-4)));
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+
           .concepts-card {
-            width: 304px;
-            height: 523px;
+            width: 100%;
+            min-height: 523px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
+            overflow-wrap: anywhere;
 
             .concept-content {
               .section-title {
                 .section-label {
-                  font-size: 16px;
+                  font-size: 1rem;
                 }
               }
               .section-heading-content {
                 gap: var(--space-1);
                 h3 {
-                  font-size: 32px;
+                  font-size: 2rem;
                   line-height: var(--line-height-card-title-small);
                 }
 
                 p {
-                  font-size: 18px;
+                  font-size: 1.125rem;
                 }
               }
             }
@@ -3076,34 +3086,32 @@ footer > .container {
         }
 
         .second-row {
-          display: flex;
-          flex-direction: row;
-          justify-content: center;
-          margin-inline: auto;
-          gap: var(--space-4);
+          width: min(100%, calc(2 * 304px + var(--space-4)));
+          grid-template-columns: repeat(2, minmax(0, 1fr));
 
           .concepts-card {
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            width: 304px;
-            height: 523px;
+            width: 100%;
+            min-height: 523px;
+            overflow-wrap: anywhere;
 
             .concept-content {
               .section-title {
                 .section-label {
-                  font-size: 16px;
+                  font-size: 1rem;
                 }
               }
               .section-heading-content {
                 gap: var(--space-1);
                 h3 {
-                  font-size: 32px;
+                  font-size: 2rem;
                   line-height: var(--line-height-card-title-small);
                 }
 
                 p {
-                  font-size: 18px;
+                  font-size: 1.125rem;
                 }
               }
             }
@@ -3152,12 +3160,14 @@ footer > .container {
       }
 
       .concepts-portfolio-list {
+        grid-template-columns: minmax(0, 1fr);
+
         .concepts-row {
           padding: var(--space-5) 0 var(--space-5) 0;
 
           .concepts-featured-card {
-            display: flex;
-            flex-direction: row;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             align-items: center;
             gap: var(--space-7);
 
@@ -3165,18 +3175,20 @@ footer > .container {
               display: flex;
               flex-direction: column;
               gap: var(--space-3);
-              min-width: 600px;
+              min-width: 0;
+              max-width: 600px;
               margin-inline: 0;
+              overflow-wrap: anywhere;
 
               .concepts-content-top {
                 max-width: 560px;
                 h3 {
-                  font-size: 40px;
+                  font-size: 2.5rem;
                   line-height: var(--line-height-card-title-small);
                 }
 
                 p {
-                  font-size: 18px;
+                  font-size: 1.125rem;
                 }
               }
 
@@ -3184,6 +3196,10 @@ footer > .container {
                 display: flex;
                 flex-direction: row;
                 gap: var(--space-2);
+
+                .tag {
+                  font-size: 0.875rem;
+                }
               }
             }
 

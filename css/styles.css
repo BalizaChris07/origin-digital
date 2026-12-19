@@ -1114,8 +1114,9 @@ footer > .container {
       list-style: none;
 
       .snapshot-stats-item {
-        padding-left: 2rem;
+        padding-left: min(2rem, var(--space-5));
         border-left: 2px solid hsla(210, 43%, 3%, 0.15);
+        overflow-wrap: anywhere;
       }
 
       .snapshot-stat-value {
@@ -1271,7 +1272,9 @@ footer > .container {
         display: flex;
         flex-direction: column;
         gap: var(--space-12);
+        min-width: 0;
         padding-bottom: var(--space-40);
+        overflow-wrap: anywhere;
 
         h3 {
           line-height: var(--line-height-card-title-small);
@@ -2484,8 +2487,8 @@ footer > .container {
       }
 
       img {
-        width: 37.5rem;
-        height: 40rem;
+        width: 600px;
+        height: 640px;
       }
     }
   }
@@ -2639,12 +2642,15 @@ footer > .container {
           display: flex;
           flex-direction: row;
           gap: var(--space-3);
+          min-width: 0;
           max-width: 296px;
           height: auto;
           margin-inline: auto;
 
           .what-you-get-card-content {
             gap: var(--space-4);
+            min-width: 0;
+            overflow-wrap: anywhere;
 
             h3 {
               font-size: 26px;
@@ -2707,7 +2713,6 @@ footer > .container {
           display: flex;
           flex-direction: column;
           gap: var(--space-1);
-          padding-left: min(2rem, var(--space-5));
 
           .snapshot-stat-value {
             font-size: calc(1.5rem + clamp(24px, calc(24px + (100vw - 1024px) / 13), 56px));

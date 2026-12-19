@@ -307,6 +307,11 @@ header nav > .container {
   margin: 0;
 }
 
+.logo > img {
+  width: 144px;
+  height: auto;
+}
+
 .nav-content {
   width: 100%;
 }
@@ -2036,6 +2041,10 @@ footer > .container {
 @media (min-width: 1024px) {
   header nav > .container {
     padding-inline: var(--page-padding-desktop);
+  }
+
+  .logo > img {
+    width: 160px;
   }
 
   .nav-content {

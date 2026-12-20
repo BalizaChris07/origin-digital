@@ -444,6 +444,10 @@ footer > .container {
 
 .hero--home {
   min-height: 812px;
+  background-image: url("../images/home-hero.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .hero > .container {

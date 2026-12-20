@@ -2015,6 +2015,12 @@ footer > .container {
     flex-direction: row;
     gap: var(--space-5);
 
+    @media (width < 1024px) {
+      .hero-image {
+        min-width: 0;
+      }
+    }
+
     h1 {
       font-size: 44px;
       line-height: var(--line-height-display);

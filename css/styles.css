@@ -1355,6 +1355,12 @@ footer > .container {
   background-color: var(--color-surface-teal);
   color: var(--color-text-primary);
 
+  .section-title h2 {
+    @media (width < 1024px) {
+      overflow-wrap: anywhere;
+    }
+  }
+
   .why-us-list {
     list-style: none;
   }

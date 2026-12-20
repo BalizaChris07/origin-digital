@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <!-- Services Why Us · Fair pricing. Original art for Origin Digital. -->
+  <g transform="scale(1.25)">
+    <rect x="0" y="0" width="960" height="960" rx="0" fill="#0C1F26"/>
+    <rect x="98" y="131" width="764" height="698" rx="34" fill="#102D38" stroke="#1F4E5F" stroke-width="3"/>
+    <path d="M147 182h68m531 590h68" fill="none" stroke="#326172" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(238 302) rotate(-10 135 160)">
+    <rect x="4" y="9" width="271" height="323" rx="12" fill="#09171C"/>
+    <rect x="0" y="0" width="271" height="323" rx="15" fill="#1F4E5F" stroke="#76A6AD" stroke-width="4"/>
+    <path d="M29 48h133m-133 40h208m-208 39h184m-184 39h196m-196 39h133" fill="none" stroke="#C3DADC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(411 260) rotate(6 153 183)">
+    <rect x="8" y="10" width="307" height="367" rx="12" fill="#09171C"/>
+    <rect x="0" y="0" width="307" height="367" rx="14" fill="#F2F2F2" stroke="#09171C" stroke-width="4"/>
+    <rect x="31" y="40" width="115" height="12" rx="5" fill="#D2A66D"/>
+    <path d="M31 83h245m-245 55h245m-245 55h245m-245 55h245m-245 55h245" fill="none" stroke="#76A6AD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M35 116h123m63 0h47" fill="none" stroke="#1F4E5F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M35 171h123m63 0h47" fill="none" stroke="#1F4E5F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M35 226h123m63 0h47" fill="none" stroke="#1F4E5F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M35 281h123m63 0h47" fill="none" stroke="#1F4E5F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M190 330h78" fill="none" stroke="#1F4E5F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

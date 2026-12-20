@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="630" viewBox="0 0 1120 630">
+  <!-- Services Process · Development. Original art for Origin Digital. -->
+  <g transform="scale(1.1666666666666667)">
+    <rect x="0" y="0" width="960" height="540" rx="0" fill="#0C1F26"/>
+    <rect x="112" y="67" width="736" height="406" rx="29" fill="#102D38" stroke="#1F4E5F" stroke-width="3"/>
+    <path d="M149 104h59m546 323h59" fill="none" stroke="#326172" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="226" y="183" width="109" height="75" rx="12" fill="#1F4E5F" stroke="#76A6AD" stroke-width="4"/>
+    <rect x="226" y="291" width="109" height="75" rx="12" fill="#1F4E5F" stroke="#76A6AD" stroke-width="4"/>
+    <path d="m253 207-12 13 12 13m53-26 12 13-12 13m-38 7 21-40" fill="none" stroke="#C3DADC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M248 313h65m-65 17h47m-47 17h32" fill="none" stroke="#C3DADC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M335 220h42m-42 109h42" fill="none" stroke="#76A6AD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 9"/>
+    <g transform="translate(377 133)">
+    <rect x="7" y="8" width="346" height="275" rx="16" fill="#09171C"/>
+    <rect x="0" y="0" width="346" height="275" rx="16" fill="#F2F2F2" stroke="#09171C" stroke-width="4"/>
+    <path d="M0 35H346" fill="none" stroke="#C3DADC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="18" cy="18" r="4" fill="#D2A66D"/>
+    <circle cx="33" cy="18" r="4" fill="#76A6AD"/>
+    <circle cx="48" cy="18" r="4" fill="#76A6AD"/>
+    <rect x="20" y="58" width="306" height="85" rx="7" fill="#1F4E5F"/>
+    <rect x="20" y="158" width="142" height="70" rx="7" fill="#C3DADC"/>
+    <rect x="174" y="158" width="152" height="70" rx="7" fill="#76A6AD"/>
+    <path d="M38 84h126m-126 20h93" fill="none" stroke="#C3DADC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="117" width="65" height="12" rx="4" fill="#D2A66D"/>
+    </g>
+    <g transform="translate(709 389)">
+    <circle cx="4" cy="5" r="38" fill="#09171C"/>
+    <circle cx="0" cy="0" r="38" fill="#1F4E5F" stroke="#76A6AD" stroke-width="4"/>
+    <path d="m-14 0 10 10 20-24" fill="none" stroke="#D2A66D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

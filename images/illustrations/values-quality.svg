@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <!-- About Values · Quality. Original art for Origin Digital. -->
+  <g transform="scale(1.3333333333333333)">
+    <rect x="0" y="0" width="960" height="540" rx="0" fill="#0C1F26"/>
+    <rect x="112" y="67" width="736" height="406" rx="29" fill="#102D38" stroke="#1F4E5F" stroke-width="3"/>
+    <path d="M149 104h59m546 323h59" fill="none" stroke="#326172" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M225 143h508M225 198h508M225 253h508M225 308h508M225 363h508M282 125v258M387 125v258M492 125v258M597 125v258M702 125v258" fill="none" stroke="#1F4E5F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(266 159)">
+    <rect x="7" y="8" width="414" height="230" rx="16" fill="#09171C"/>
+    <rect x="0" y="0" width="414" height="230" rx="16" fill="#F2F2F2" stroke="#09171C" stroke-width="4"/>
+    <path d="M0 35H414" fill="none" stroke="#C3DADC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="18" cy="18" r="4" fill="#D2A66D"/>
+    <circle cx="33" cy="18" r="4" fill="#76A6AD"/>
+    <circle cx="48" cy="18" r="4" fill="#76A6AD"/>
+    <rect x="24" y="58" width="157" height="142" rx="8" fill="#1F4E5F"/>
+    <path d="M207 77h166M207 102h132M207 126h112" fill="none" stroke="#76A6AD" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="207" y="155" width="120" height="30" rx="6" fill="#D2A66D"/>
+    </g>
+    <path d="M244 160v230m-10-230h20m-20 230h20M265 411h414m-414-9v18m414-18v18" fill="none" stroke="#76A6AD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(684 181)">
+    <circle cx="4" cy="5" r="38" fill="#09171C"/>
+    <circle cx="0" cy="0" r="38" fill="#1F4E5F" stroke="#76A6AD" stroke-width="4"/>
+    <path d="m-14 0 10 10 20-24" fill="none" stroke="#D2A66D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <!-- About Values · Transparency. Original art for Origin Digital. -->
+  <g transform="scale(1.3333333333333333)">
+    <rect x="0" y="0" width="960" height="540" rx="0" fill="#0C1F26"/>
+    <rect x="112" y="67" width="736" height="406" rx="29" fill="#102D38" stroke="#1F4E5F" stroke-width="3"/>
+    <path d="M149 104h59m546 323h59" fill="none" stroke="#326172" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(270 142)">
+    <rect x="5" y="7" width="218" height="170" rx="12" fill="#09171C"/>
+    <rect x="0" y="0" width="218" height="170" rx="12" fill="#1F4E5F" stroke="#76A6AD" stroke-width="4"/>
+    <rect x="19" y="22" width="67.58" height="9" rx="4" fill="#D2A66D"/>
+    <path d="M20 53H198M20 75H185M20 97H173" fill="none" stroke="#C3DADC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(306 173)">
+    <rect x="5" y="7" width="218" height="170" rx="12" fill="#09171C"/>
+    <rect x="0" y="0" width="218" height="170" rx="12" fill="#1F4E5F" stroke="#76A6AD" stroke-width="4"/>
+    <rect x="19" y="22" width="67.58" height="9" rx="4" fill="#D2A66D"/>
+    <path d="M20 53H198M20 75H185M20 97H173" fill="none" stroke="#C3DADC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(420 169)">
+    <rect x="5" y="8" width="284" height="225" rx="12" fill="#09171C"/>
+    <rect x="0" y="0" width="284" height="225" rx="14" fill="#F2F2F2" stroke="#09171C" stroke-width="4"/>
+    <path d="M28 42h137" fill="none" stroke="#1F4E5F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M30 67h225" fill="none" stroke="#76A6AD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="30" y="92" width="24" height="24" rx="5" fill="#1F4E5F" stroke="#1F4E5F" stroke-width="3"/>
+    <path d="m36 104 5 5 8-10" fill="none" stroke="#D2A66D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M70 104h176" fill="none" stroke="#76A6AD" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="30" y="134" width="24" height="24" rx="5" fill="#1F4E5F" stroke="#1F4E5F" stroke-width="3"/>
+    <path d="m36 146 5 5 8-10" fill="none" stroke="#D2A66D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M70 146h176" fill="none" stroke="#76A6AD" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="30" y="176" width="24" height="24" rx="5" fill="#F2F2F2" stroke="#1F4E5F" stroke-width="3"/>
+    <path d="M35 188h14" fill="none" stroke="#76A6AD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M70 188h135" fill="none" stroke="#76A6AD" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

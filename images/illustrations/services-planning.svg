@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="630" viewBox="0 0 1120 630">
+  <!-- Services Process · Planning. Original art for Origin Digital. -->
+  <g transform="scale(1.1666666666666667)">
+    <rect x="0" y="0" width="960" height="540" rx="0" fill="#0C1F26"/>
+    <rect x="112" y="67" width="736" height="406" rx="29" fill="#102D38" stroke="#1F4E5F" stroke-width="3"/>
+    <path d="M149 104h59m546 323h59" fill="none" stroke="#326172" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M481 231v57M283 309v-21h396v21" fill="none" stroke="#76A6AD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="408" y="138" width="144" height="93" rx="12" fill="#F2F2F2" stroke="#09171C" stroke-width="4"/>
+    <rect x="420" y="152" width="120" height="17" rx="5" fill="#1F4E5F"/>
+    <path d="M423 187h112m-112 20h78" fill="none" stroke="#76A6AD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="212" y="307" width="141" height="104" rx="10" fill="#1F4E5F" stroke="#76A6AD" stroke-width="4"/>
+    <rect x="226" y="322" width="112" height="25" rx="5" fill="#102D38"/>
+    <path d="M228 369h105m-105 20h77" fill="none" stroke="#C3DADC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="410" y="307" width="141" height="104" rx="10" fill="#F2F2F2" stroke="#09171C" stroke-width="4"/>
+    <rect x="424" y="322" width="112" height="25" rx="5" fill="#D2A66D"/>
+    <path d="M426 369h105m-105 20h77" fill="none" stroke="#1F4E5F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="608" y="307" width="141" height="104" rx="10" fill="#1F4E5F" stroke="#76A6AD" stroke-width="4"/>
+    <rect x="622" y="322" width="112" height="25" rx="5" fill="#102D38"/>
+    <path d="M624 369h105m-105 20h77" fill="none" stroke="#C3DADC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="480" cy="288" r="8" fill="#D2A66D"/>
+  </g>
+</svg>

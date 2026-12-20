@@ -11,9 +11,17 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="preload"
+      as="image"
+      href="images/home-hero.webp"
+      fetchpriority="high"
+    />
+    <link rel="icon" type="image/svg+xml" href="images/branding/favicon.svg" />
     <title>Origin Digital | Small Business Web Development</title>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
       <!-- ! NAVIGATION -->
       <nav aria-label="Primary navigation">
@@ -21,7 +29,12 @@
           <div class="nav-content">
             <div class="nav-top">
               <a href="index.html" class="logo">
-                <img src="images/logo.png" alt="Origin Digital" />
+                <img
+                  src="images/branding/logo-dark.svg"
+                  alt="Origin Digital home"
+                  width="274"
+                  height="60"
+                />
               </a>
 
               <button
@@ -58,7 +71,7 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <!-- ! HERO -->
       <section class="hero hero--home">
         <div class="container">
@@ -101,7 +114,7 @@
           <ul class="why-us-list">
             <li>
               <article class="why-us-card">
-                <img src="images/why-us-icon-1.png" alt="" />
+                <img src="images/icons/looks-light.svg" alt="" />
 
                 <div class="why-us-card-content">
                   <h3>Professional quality</h3>
@@ -115,7 +128,7 @@
 
             <li>
               <article class="why-us-card">
-                <img src="images/why-us-icon-2.png" alt="" />
+                <img src="images/icons/speed-light.svg" alt="" />
 
                 <div class="why-us-card-content">
                   <h3>Fast turnaround</h3>
@@ -129,7 +142,7 @@
 
             <li>
               <article class="why-us-card">
-                <img src="images/why-us-icon-3.png" alt="" />
+                <img src="images/icons/price-change-light.svg" alt="" />
 
                 <div class="why-us-card-content">
                   <h3>Fair pricing</h3>
@@ -143,7 +156,7 @@
 
             <li>
               <article class="why-us-card">
-                <img src="images/why-us-icon-4.png" alt="" />
+                <img src="images/icons/web-light.svg" alt="" />
 
                 <div class="why-us-card-content">
                   <h3>Responsive websites</h3>
@@ -187,7 +200,7 @@
             <li>
               <article class="service-card">
                 <div class="service-card-top">
-                  <img src="images/service-icon-1.png" alt="" />
+                  <img src="images/icons/language-light.svg" alt="" />
 
                   <div class="service-card-content">
                     <h3>Custom business website development</h3>
@@ -202,7 +215,7 @@
             <li>
               <article class="service-card">
                 <div class="service-card-top">
-                  <img src="images/service-icon-2.png" alt="" />
+                  <img src="images/icons/devices-light.svg" alt="" />
 
                   <div class="service-card-content">
                     <h3>Responsive website design</h3>
@@ -220,7 +233,7 @@
             <li>
               <article class="service-card">
                 <div class="service-card-top">
-                  <img src="images/service-icon-3.png" alt="" />
+                  <img src="images/icons/design-services-light.svg" alt="" />
 
                   <div class="service-card-content">
                     <h3>Website redesign</h3>
@@ -237,7 +250,7 @@
             <li>
               <article class="service-card">
                 <div class="service-card-top">
-                  <img src="images/service-icon-4.png" alt="" />
+                  <img src="images/icons/web-asset-light.svg" alt="" />
 
                   <div class="service-card-content">
                     <h3>Landing page development</h3>
@@ -271,7 +284,7 @@
 
           <ol class="process-list">
             <li class="process-card">
-              <img src="images/process-icon-1.png" alt="" />
+              <img src="images/icons/manage-search-dark.svg" alt="" />
 
               <div class="process-card-content">
                 <h3>Discovery and the hard questions</h3>
@@ -283,7 +296,7 @@
             </li>
 
             <li class="process-card">
-              <img src="images/process-icon-2.png" alt="" />
+              <img src="images/icons/architecture-dark.svg" alt="" />
 
               <div class="process-card-content">
                 <h3>Planning the architecture</h3>
@@ -295,7 +308,7 @@
             </li>
 
             <li class="process-card">
-              <img src="images/process-icon-3.png" alt="" />
+              <img src="images/icons/code-dark.svg" alt="" />
 
               <div class="process-card-content">
                 <h3>Development and the real work</h3>
@@ -307,7 +320,7 @@
             </li>
 
             <li class="process-card">
-              <img src="images/process-icon-4.png" alt="" />
+              <img src="images/icons/rocket-launch-dark.svg" alt="" />
 
               <div class="process-card-content">
                 <h3>Launch and handoff</h3>
@@ -346,8 +359,9 @@
               <li>
                 <article class="portfolio-card">
                   <img
-                    src="images/portfolio-1.png"
-                    alt="Preview of The Warm Room restaurant website concept"
+                    src="images/warm-room.webp"
+                    alt="Candlelit restaurant table under pendant lights"
+                    loading="lazy"
                   />
 
                   <div class="portfolio-card-content">
@@ -367,8 +381,11 @@
                     </div>
 
                     <div class="portfolio-card-actions">
-                      <a href="portfolio.html" class="btn btn--link">
-                        View Project
+                      <a
+                        href="portfolio.html#the-warm-room"
+                        class="btn btn--link"
+                      >
+                        The Warm Room brief
                       </a>
                     </div>
                   </div>
@@ -378,8 +395,9 @@
               <li>
                 <article class="portfolio-card">
                   <img
-                    src="images/portfolio-2.png"
-                    alt="Preview of Quiet Certainty clinic website concept"
+                    src="images/quiet-certainty.webp"
+                    alt="Clinic reception desk beneath an illuminated cross"
+                    loading="lazy"
                   />
 
                   <div class="portfolio-card-content">
@@ -400,8 +418,11 @@
                     </div>
 
                     <div class="portfolio-card-actions">
-                      <a href="portfolio.html" class="btn btn--link">
-                        View Project
+                      <a
+                        href="portfolio.html#quiet-certainty"
+                        class="btn btn--link"
+                      >
+                        Quiet Certainty brief
                       </a>
                     </div>
                   </div>
@@ -411,8 +432,9 @@
               <li>
                 <article class="portfolio-card">
                   <img
-                    src="images/portfolio-3.png"
-                    alt="Preview of Sweat and Steel fitness website concept"
+                    src="images/sweat-and-steel.webp"
+                    alt="Rack of dumbbells inside a gym"
+                    loading="lazy"
                   />
 
                   <div class="portfolio-card-content">
@@ -433,8 +455,11 @@
                     </div>
 
                     <div class="portfolio-card-actions">
-                      <a href="portfolio.html" class="btn btn--link">
-                        View Project
+                      <a
+                        href="portfolio.html#sweat-and-steel"
+                        class="btn btn--link"
+                      >
+                        Sweat and Steel brief
                       </a>
                     </div>
                   </div>
@@ -453,7 +478,7 @@
       <section class="cta-split">
         <div class="container">
           <div class="cta-card">
-            <img src="images/cta-icon-1.png" alt="" />
+            <img src="images/icons/work-dark.svg" alt="" />
 
             <div class="cta-card-content">
               <h2>Start your project</h2>
@@ -470,7 +495,7 @@
           </div>
 
           <div class="cta-card">
-            <img src="images/cta-icon-2.png" alt="" />
+            <img src="images/icons/design-services-dark.svg" alt="" />
 
             <div class="cta-card-content">
               <h2>Let's talk</h2>
@@ -494,7 +519,12 @@
       <div class="container">
         <div class="footer-contents">
           <a href="index.html" class="logo">
-            <img src="images/logo.png" alt="Origin Digital" />
+            <img
+              src="images/branding/logo-light.svg"
+              alt="Origin Digital home"
+              width="274"
+              height="60"
+            />
           </a>
 
           <nav aria-label="Footer navigation">
@@ -507,41 +537,6 @@
               <li><a href="contact.html">Contact</a></li>
             </ul>
           </nav>
-
-          <ul class="footer-social-links">
-            <li>
-              <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-              >
-                <img src="images/social-icon-linkedin.png" alt="" />
-              </a>
-            </li>
-
-            <li>
-              <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Instagram"
-              >
-                <img src="images/social-icon-instagram.png" alt="" />
-              </a>
-            </li>
-
-            <li>
-              <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-              >
-                <img src="images/social-icon-github.png" alt="" />
-              </a>
-            </li>
-          </ul>
         </div>
 
         <div class="footer-credits">

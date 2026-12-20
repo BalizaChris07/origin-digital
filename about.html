@@ -11,9 +11,11 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" type="image/svg+xml" href="images/branding/favicon.svg" />
     <title>About | Origin Digital</title>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
       <!-- ! NAVIGATION -->
       <!-- ! NAVIGATION -->
@@ -22,7 +24,12 @@
           <div class="nav-content">
             <div class="nav-top">
               <a href="index.html" class="logo">
-                <img src="images/logo.png" alt="Origin Digital" />
+                <img
+                  src="images/branding/logo-dark.svg"
+                  alt="Origin Digital home"
+                  width="274"
+                  height="60"
+                />
               </a>
 
               <button
@@ -59,7 +66,7 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <!-- ! HERO -->
       <section class="hero hero--split">
         <div class="container">
@@ -87,7 +94,12 @@
               </div>
             </div>
 
-            <img src="images/hero-split-image.png" alt="" class="hero-image" />
+            <img
+              src="images/hero-split-image.webp"
+              alt=""
+              class="hero-image"
+              fetchpriority="high"
+            />
           </div>
         </div>
       </section>
@@ -112,17 +124,17 @@
 
                 <ul class="story-list">
                   <li>
-                    <img src="images/story-icon-1.png" alt="" />
+                    <img src="images/icons/signature-light.svg" alt="" />
                     Professional design that respects your brand and your budget
                   </li>
 
                   <li>
-                    <img src="images/story-icon-2.png" alt="" />
+                    <img src="images/icons/problem-light.svg" alt="" />
                     Practical solutions built to solve real business problems
                   </li>
 
                   <li>
-                    <img src="images/story-icon-3.png" alt="" />
+                    <img src="images/icons/communication-light.svg" alt="" />
                     Clear communication from the first call to the final launch
                   </li>
                 </ul>
@@ -143,7 +155,7 @@
             </div>
           </div>
 
-          <img src="images/story-image.png" alt="" class="story-image" />
+          <img src="images/story-image.webp" alt="" class="story-image" />
         </div>
       </section>
 
@@ -195,7 +207,12 @@
               </a>
             </div>
           </div>
-          <img src="images/purpose-image.png" alt="" class="purpose-image" />
+          <img
+            src="images/purpose-image.webp"
+            alt=""
+            class="purpose-image"
+            loading="lazy"
+          />
         </div>
       </section>
 
@@ -230,7 +247,7 @@
             <ul class="values-list">
               <li class="value-card">
                 <img
-                  src="images/value-image-1.png"
+                  src="images/illustrations/values-quality.svg"
                   alt=""
                   class="value-image"
                 />
@@ -248,7 +265,7 @@
 
               <li class="value-card">
                 <img
-                  src="images/value-image-2.png"
+                  src="images/illustrations/values-transparency.svg"
                   alt=""
                   class="value-image"
                 />
@@ -266,7 +283,7 @@
 
               <li class="value-card">
                 <img
-                  src="images/value-image-3.png"
+                  src="images/illustrations/values-client-focus.svg"
                   alt=""
                   class="value-image"
                 />
@@ -283,7 +300,7 @@
 
               <li class="value-card">
                 <img
-                  src="images/value-image-4.png"
+                  src="images/illustrations/values-modern-thinking.svg"
                   alt=""
                   class="value-image"
                 />
@@ -303,352 +320,6 @@
         </div>
       </section>
 
-      <!-- ! PEOPLE -->
-      <section class="people">
-        <div class="container">
-          <div class="section-title">
-            <p class="section-label">People</p>
-
-            <div class="section-heading-content">
-              <h2>Our team</h2>
-              <p>The people who turn ideas into clear, useful websites.</p>
-            </div>
-          </div>
-
-          <ul class="people-card-list">
-            <li class="people-card">
-              <img
-                src="images/people-image-1.png"
-                alt="Portrait of Leo Vance"
-                class="people-image"
-              />
-
-              <div class="people-description">
-                <div class="people-title">
-                  <h3>Leo Vance</h3>
-                  <p>Founder, developer</p>
-                </div>
-
-                <p>
-                  Writes clean code that loads fast and lasts. He believes a
-                  website should be a sharp tool.
-                </p>
-              </div>
-
-              <ul class="people-social-links">
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Leo Vance on LinkedIn"
-                  >
-                    <img src="images/social-icon-linkedin.png" alt="" />
-                  </a>
-                </li>
-
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Leo Vance on Instagram"
-                  >
-                    <img src="images/social-icon-instagram.png" alt="" />
-                  </a>
-                </li>
-
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Leo Vance on GitHub"
-                  >
-                    <img src="images/social-icon-github.png" alt="" />
-                  </a>
-                </li>
-              </ul>
-            </li>
-
-            <li class="people-card">
-              <img
-                src="images/people-image-2.png"
-                alt="Portrait of Clara Miro"
-                class="people-image"
-              />
-
-              <div class="people-description">
-                <div class="people-title">
-                  <h3>Clara Miro</h3>
-                  <p>Lead designer</p>
-                </div>
-
-                <p>
-                  Shapes visual identities that speak clearly. She finds the
-                  honest truth in every brand.
-                </p>
-              </div>
-
-              <ul class="people-social-links">
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Clara Miro on LinkedIn"
-                  >
-                    <img src="images/social-icon-linkedin.png" alt="" />
-                  </a>
-                </li>
-
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Clara Miro on Instagram"
-                  >
-                    <img src="images/social-icon-instagram.png" alt="" />
-                  </a>
-                </li>
-
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Clara Miro on GitHub"
-                  >
-                    <img src="images/social-icon-github.png" alt="" />
-                  </a>
-                </li>
-              </ul>
-            </li>
-
-            <li class="people-card">
-              <img
-                src="images/people-image-3.png"
-                alt="Portrait of Sam Okafor"
-                class="people-image"
-              />
-
-              <div class="people-description">
-                <div class="people-title">
-                  <h3>Sam Okafor</h3>
-                  <p>Project manager</p>
-                </div>
-
-                <p>
-                  Keeps the work on time and the talk plain. No jargon, just
-                  clear progress updates.
-                </p>
-              </div>
-
-              <ul class="people-social-links">
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Sam Okafor on LinkedIn"
-                  >
-                    <img src="images/social-icon-linkedin.png" alt="" />
-                  </a>
-                </li>
-
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Sam Okafor on Instagram"
-                  >
-                    <img src="images/social-icon-instagram.png" alt="" />
-                  </a>
-                </li>
-
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Sam Okafor on GitHub"
-                  >
-                    <img src="images/social-icon-github.png" alt="" />
-                  </a>
-                </li>
-              </ul>
-            </li>
-
-            <li class="people-card">
-              <img
-                src="images/people-image-4.png"
-                alt="Portrait of Nina Petrov"
-                class="people-image"
-              />
-
-              <div class="people-description">
-                <div class="people-title">
-                  <h3>Nina Petrov</h3>
-                  <p>SEO strategist</p>
-                </div>
-
-                <p>
-                  Makes sure the right people find your site. She builds
-                  visibility without tricks.
-                </p>
-              </div>
-
-              <ul class="people-social-links">
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Nina Petrov on LinkedIn"
-                  >
-                    <img src="images/social-icon-linkedin.png" alt="" />
-                  </a>
-                </li>
-
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Nina Petrov on Instagram"
-                  >
-                    <img src="images/social-icon-instagram.png" alt="" />
-                  </a>
-                </li>
-
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Nina Petrov on GitHub"
-                  >
-                    <img src="images/social-icon-github.png" alt="" />
-                  </a>
-                </li>
-              </ul>
-            </li>
-
-            <li class="people-card">
-              <img
-                src="images/people-image-5.png"
-                alt="Portrait of David Chen"
-                class="people-image"
-              />
-
-              <div class="people-description">
-                <div class="people-title">
-                  <h3>David Chen</h3>
-                  <p>Support lead</p>
-                </div>
-
-                <p>
-                  Answers the call after launch. He treats your site like it was
-                  his own.
-                </p>
-              </div>
-
-              <ul class="people-social-links">
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="David Chen on LinkedIn"
-                  >
-                    <img src="images/social-icon-linkedin.png" alt="" />
-                  </a>
-                </li>
-
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="David Chen on Instagram"
-                  >
-                    <img src="images/social-icon-instagram.png" alt="" />
-                  </a>
-                </li>
-
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="David Chen on GitHub"
-                  >
-                    <img src="images/social-icon-github.png" alt="" />
-                  </a>
-                </li>
-              </ul>
-            </li>
-
-            <li class="people-card">
-              <img
-                src="images/people-image-6.png"
-                alt="Portrait of Elena Rossi"
-                class="people-image"
-              />
-
-              <div class="people-description">
-                <div class="people-title">
-                  <h3>Elena Rossi</h3>
-                  <p>Content writer</p>
-                </div>
-
-                <p>
-                  Finds the words that fit. She writes copy that sounds like
-                  you, only sharper.
-                </p>
-              </div>
-
-              <ul class="people-social-links">
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Elena Rossi on LinkedIn"
-                  >
-                    <img src="images/social-icon-linkedin.png" alt="" />
-                  </a>
-                </li>
-
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Elena Rossi on Instagram"
-                  >
-                    <img src="images/social-icon-instagram.png" alt="" />
-                  </a>
-                </li>
-
-                <li>
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Elena Rossi on GitHub"
-                  >
-                    <img src="images/social-icon-github.png" alt="" />
-                  </a>
-                </li>
-              </ul>
-            </li>
-          </ul>
-        </div>
-      </section>
-
       <!-- ! WHAT YOU GET -->
       <section class="what-you-get">
         <div class="container">
@@ -656,7 +327,7 @@
 
           <ul class="what-you-get-card-list">
             <li class="what-you-get-card">
-              <img src="images/what-you-get-icon-1.png" alt="" />
+              <img src="images/icons/web-dark.svg" alt="" />
 
               <div class="what-you-get-card-content">
                 <div class="what-you-get-card-text">
@@ -677,7 +348,7 @@
             </li>
 
             <li class="what-you-get-card">
-              <img src="images/what-you-get-icon-2.png" alt="" />
+              <img src="images/icons/checklist-dark.svg" alt="" />
 
               <div class="what-you-get-card-content">
                 <div class="what-you-get-card-text">
@@ -698,7 +369,7 @@
             </li>
 
             <li class="what-you-get-card">
-              <img src="images/what-you-get-icon-3.png" alt="" />
+              <img src="images/icons/price-change-dark.svg" alt="" />
 
               <div class="what-you-get-card-content">
                 <div class="what-you-get-card-text">
@@ -719,7 +390,7 @@
             </li>
 
             <li class="what-you-get-card">
-              <img src="images/what-you-get-icon-4.png" alt="" />
+              <img src="images/icons/devices-dark.svg" alt="" />
 
               <div class="what-you-get-card-content">
                 <div class="what-you-get-card-text">
@@ -817,7 +488,12 @@
       <div class="container">
         <div class="footer-contents">
           <a href="index.html" class="logo">
-            <img src="images/logo.png" alt="Origin Digital" />
+            <img
+              src="images/branding/logo-light.svg"
+              alt="Origin Digital home"
+              width="274"
+              height="60"
+            />
           </a>
 
           <nav aria-label="Footer navigation">
@@ -830,41 +506,6 @@
               <li><a href="contact.html">Contact</a></li>
             </ul>
           </nav>
-
-          <ul class="footer-social-links">
-            <li>
-              <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-              >
-                <img src="images/social-icon-linkedin.png" alt="" />
-              </a>
-            </li>
-
-            <li>
-              <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Instagram"
-              >
-                <img src="images/social-icon-instagram.png" alt="" />
-              </a>
-            </li>
-
-            <li>
-              <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-              >
-                <img src="images/social-icon-github.png" alt="" />
-              </a>
-            </li>
-          </ul>
         </div>
 
         <div class="footer-credits">

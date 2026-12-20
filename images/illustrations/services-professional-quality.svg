@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <!-- Services Why Us · Professional quality. Original art for Origin Digital. -->
+  <g transform="scale(1.25)">
+    <rect x="0" y="0" width="960" height="960" rx="0" fill="#0C1F26"/>
+    <rect x="98" y="131" width="764" height="698" rx="34" fill="#102D38" stroke="#1F4E5F" stroke-width="3"/>
+    <path d="M147 182h68m531 590h68" fill="none" stroke="#326172" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(206 280)">
+    <rect x="7" y="8" width="536" height="353" rx="16" fill="#09171C"/>
+    <rect x="0" y="0" width="536" height="353" rx="16" fill="#F2F2F2" stroke="#09171C" stroke-width="4"/>
+    <path d="M0 35H536" fill="none" stroke="#C3DADC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="18" cy="18" r="4" fill="#D2A66D"/>
+    <circle cx="33" cy="18" r="4" fill="#76A6AD"/>
+    <circle cx="48" cy="18" r="4" fill="#76A6AD"/>
+    <rect x="27" y="61" width="482" height="112" rx="10" fill="#1F4E5F"/>
+    <path d="M56 98h201m-201 34h128" fill="none" stroke="#C3DADC" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="29" y="199" width="200" height="120" rx="10" fill="#C3DADC"/>
+    <rect x="248" y="199" width="261" height="120" rx="10" fill="#76A6AD"/>
+    </g>
+    <path d="M618 515l55 36" fill="none" stroke="#76A6AD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 10"/>
+    <circle cx="704" cy="537" r="110" fill="#09171C"/>
+    <circle cx="695" cy="524" r="110" fill="#1F4E5F" stroke="#76A6AD" stroke-width="6"/>
+    <circle cx="695" cy="524" r="89" fill="#F2F2F2"/>
+    <rect x="637" y="479" width="116" height="89" rx="8" fill="#76A6AD" stroke="#1F4E5F" stroke-width="4"/>
+    <path d="M628 472h132m-132 104h132m-123-112v122m116-122v122" fill="none" stroke="#1F4E5F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+    <circle cx="695" cy="524" r="13" fill="#D2A66D"/>
+  </g>
+</svg>

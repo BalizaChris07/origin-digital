@@ -1,4 +1,5 @@
 # Origin Digital
+**Live Demo:** [View Origin Digital](https://balizachris07.github.io/origin-digital/)
 
 Origin Digital is a six-page website for a fictional digital agency. I built it for the Learning Frontend Phase 2 portfolio to practice responsive layouts, accessible HTML, and browser testing. The projects are fictional website concepts for small businesses, and the imagery illustrates those concepts.
 
